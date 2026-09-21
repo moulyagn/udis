@@ -1,0 +1,370 @@
+.invoice-page {
+  min-height: 100vh;
+  background: #030914;
+  color: #f5f7fb;
+}
+
+.invoice-header {
+  height: 82px;
+  padding: 0 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.invoice-back {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #dce7f7;
+  padding: 11px 18px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.invoice-back:hover {
+  border-color: #438cff;
+  color: #63a4ff;
+}
+
+.invoice-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.invoice-brand img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.invoice-brand strong {
+  display: block;
+  font-size: 19px;
+}
+
+.invoice-brand span {
+  display: block;
+  margin-top: 3px;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #6d7d96;
+}
+
+.invoice-container {
+  width: min(1000px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 65px 0 90px;
+}
+
+.invoice-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.invoice-heading > span {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid rgba(65, 143, 255, 0.3);
+  border-radius: 30px;
+  color: #5da0ff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.invoice-heading h1 {
+  margin: 22px 0 12px;
+  font-size: 42px;
+  line-height: 1.15;
+}
+
+.invoice-heading p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #8191a9;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.invoice-card {
+  margin-bottom: 24px;
+  padding: 30px;
+  background: #081323;
+  border: 1px solid rgba(73, 137, 218, 0.2);
+  border-radius: 18px;
+}
+
+.invoice-section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.invoice-section-title span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: rgba(51, 124, 255, 0.12);
+  color: #5da0ff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.invoice-upload {
+  position: relative;
+  min-height: 290px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 1px dashed rgba(75, 145, 240, 0.35);
+  border-radius: 15px;
+  background: rgba(7, 20, 38, 0.65);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.invoice-upload:hover {
+  border-color: #438cff;
+  background: rgba(13, 31, 55, 0.8);
+}
+
+.invoice-upload input {
+  display: none;
+}
+
+.invoice-upload-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  border-radius: 15px;
+  background: rgba(55, 130, 255, 0.1);
+  color: #5da0ff;
+  font-size: 30px;
+}
+
+.invoice-upload h3 {
+  max-width: 600px;
+  margin: 0 20px 8px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.invoice-upload p {
+  margin: 0 0 20px;
+  color: #71829b;
+  font-size: 13px;
+}
+
+.invoice-choose {
+  padding: 11px 20px;
+  border-radius: 8px;
+  background: #3278ed;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.verification-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.verification-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.verification-item > div {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(55, 130, 255, 0.1);
+  color: #5da0ff;
+  font-weight: 700;
+}
+
+.verification-item strong {
+  display: block;
+  font-size: 14px;
+}
+
+.verification-item p {
+  margin: 5px 0 0;
+  color: #71829b;
+  font-size: 12px;
+}
+
+.invoice-error {
+  margin: 20px 0;
+  padding: 15px 18px;
+  border: 1px solid rgba(255, 70, 70, 0.25);
+  border-radius: 10px;
+  background: rgba(255, 50, 50, 0.07);
+  color: #ff8d8d;
+  font-size: 13px;
+}
+
+.verify-invoice {
+  display: block;
+  margin: 30px auto 0;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 9px;
+  background: #3278ed;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(50, 120, 237, 0.2);
+}
+
+.verify-invoice:hover {
+  background: #438cff;
+}
+
+.verify-invoice:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.invoice-result {
+  padding: 35px;
+  background: #081323;
+  border: 1px solid rgba(73, 137, 218, 0.2);
+  border-radius: 18px;
+}
+
+.result-status {
+  text-align: center;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.result-status span {
+  color: #55a2ff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.result-status h2 {
+  margin: 15px 0 0;
+  font-size: 22px;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.result-box {
+  padding: 20px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.result-box span {
+  display: block;
+  margin-bottom: 9px;
+  color: #71829b;
+  font-size: 12px;
+}
+
+.result-box strong {
+  font-size: 17px;
+}
+
+.invoice-issues {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255, 70, 70, 0.05);
+  border: 1px solid rgba(255, 70, 70, 0.15);
+}
+
+.invoice-issues h3 {
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+
+.invoice-issues p {
+  margin: 7px 0;
+  color: #aab6c8;
+  font-size: 13px;
+}
+
+.new-invoice {
+  display: block;
+  margin: 30px auto 0;
+  padding: 13px 24px;
+  border: 1px solid rgba(75, 145, 240, 0.3);
+  border-radius: 9px;
+  background: transparent;
+  color: #5da0ff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.new-invoice:hover {
+  background: rgba(55, 130, 255, 0.08);
+}
+
+@media (max-width: 700px) {
+  .invoice-header {
+    padding: 0 20px;
+  }
+
+  .invoice-container {
+    width: calc(100% - 30px);
+    padding-top: 40px;
+  }
+
+  .invoice-heading h1 {
+    font-size: 32px;
+  }
+
+  .invoice-card,
+  .invoice-result {
+    padding: 22px;
+  }
+
+  .verification-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .result-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .invoice-brand span {
+    display: none;
+  }
+}

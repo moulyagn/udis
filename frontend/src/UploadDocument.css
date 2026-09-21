@@ -1,0 +1,703 @@
+/* =========================================================
+   UDIS UPLOAD DOCUMENT
+   FUTURISTIC AI / DARK GLASSMORPHISM THEME
+========================================================= */
+
+.upload-page {
+  min-height: 100vh;
+  width: 100%;
+
+  background:
+    radial-gradient(
+      circle at 70% 15%,
+      rgba(37, 99, 235, 0.12),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 20% 80%,
+      rgba(34, 211, 238, 0.05),
+      transparent 28%
+    ),
+    #02050d;
+
+  color: white;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.upload-header {
+  height: 76px;
+
+  padding: 0 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+
+  background: rgba(3, 9, 18, 0.80);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  position: sticky;
+  top: 0;
+
+  z-index: 10;
+}
+
+
+/* Back */
+
+.upload-back {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+
+  border-radius: 9px;
+
+  padding: 9px 14px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  color: rgba(255, 255, 255, 0.65);
+
+  font-size: 11px;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.upload-back:hover {
+  color: white;
+
+  border-color: rgba(96, 165, 250, 0.25);
+
+  background: rgba(37, 99, 235, 0.08);
+}
+
+
+/* Brand */
+
+.upload-brand {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.upload-logo {
+  width: 40px;
+  height: 40px;
+
+  overflow: hidden;
+
+  border-radius: 10px;
+
+  background: white;
+
+  box-shadow:
+    0 0 25px rgba(37, 99, 235, 0.30);
+}
+
+.upload-logo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.upload-brand strong,
+.upload-brand span {
+  display: block;
+}
+
+.upload-brand strong {
+  font-size: 16px;
+
+  letter-spacing: 0.8px;
+}
+
+.upload-brand span {
+  margin-top: 2px;
+
+  color: rgba(255, 255, 255, 0.35);
+
+  font-size: 7px;
+
+  letter-spacing: 1.2px;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.upload-content {
+  width: min(900px, 90%);
+
+  margin: 0 auto;
+
+  padding: 65px 0 80px;
+}
+
+
+/* Heading */
+
+.upload-heading {
+  text-align: center;
+
+  margin-bottom: 40px;
+}
+
+.upload-badge {
+  display: inline-flex;
+
+  padding: 7px 13px;
+
+  border: 1px solid rgba(96, 165, 250, 0.20);
+
+  border-radius: 20px;
+
+  background: rgba(37, 99, 235, 0.07);
+
+  color: #60a5fa;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+}
+
+.upload-heading h1 {
+  margin: 18px 0 10px;
+
+  font-size: 42px;
+
+  letter-spacing: -1px;
+}
+
+.upload-heading p {
+  max-width: 550px;
+
+  margin: 0 auto;
+
+  color: rgba(255, 255, 255, 0.45);
+
+  font-size: 12px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   DROPZONE
+========================================================= */
+
+.upload-dropzone {
+  min-height: 310px;
+
+  padding: 45px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  border: 1px dashed
+    rgba(96, 165, 250, 0.25);
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(13, 28, 48, 0.70),
+      rgba(5, 12, 23, 0.70)
+    );
+
+  box-shadow:
+    inset 0 1px 0
+      rgba(255, 255, 255, 0.035),
+
+    0 25px 70px
+      rgba(0, 0, 0, 0.20);
+
+  transition: 0.25s ease;
+}
+
+.upload-dropzone:hover,
+.upload-dropzone.drag-active {
+  border-color:
+    rgba(96, 165, 250, 0.55);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(17, 39, 68, 0.75),
+      rgba(5, 13, 25, 0.75)
+    );
+
+  box-shadow:
+    0 0 45px
+      rgba(37, 99, 235, 0.08),
+
+    inset 0 1px 0
+      rgba(255, 255, 255, 0.05);
+}
+
+
+/* Upload icon */
+
+.upload-icon {
+  width: 70px;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 18px;
+
+  border-radius: 20px;
+
+  background:
+    rgba(37, 99, 235, 0.10);
+
+  border: 1px solid
+    rgba(96, 165, 250, 0.15);
+
+  color: #60a5fa;
+
+  font-size: 30px;
+
+  box-shadow:
+    0 0 35px
+      rgba(37, 99, 235, 0.10);
+}
+
+.upload-dropzone h2 {
+  margin: 0 0 8px;
+
+  font-size: 19px;
+}
+
+.upload-dropzone > p {
+  margin: 0 0 20px;
+
+  color: rgba(255, 255, 255, 0.38);
+
+  font-size: 11px;
+}
+
+
+/* Choose button */
+
+.choose-file {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  height: 42px;
+
+  padding: 0 18px;
+
+  border-radius: 9px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #4f8cff
+    );
+
+  color: white;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 28px
+      rgba(37, 99, 235, 0.25);
+
+  transition: 0.25s ease;
+}
+
+.choose-file:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 14px 35px
+      rgba(37, 99, 235, 0.38);
+}
+
+.choose-file input {
+  display: none;
+}
+
+.upload-format {
+  margin-top: 15px;
+
+  color: rgba(255, 255, 255, 0.25);
+
+  font-size: 9px;
+}
+
+
+/* =========================================================
+   SELECTED FILE
+========================================================= */
+
+.selected-file {
+  width: min(600px, 100%);
+
+  padding: 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  border: 1px solid
+    rgba(96, 165, 250, 0.15);
+
+  border-radius: 13px;
+
+  background:
+    rgba(37, 99, 235, 0.055);
+
+  text-align: left;
+}
+
+.file-icon {
+  width: 48px;
+  height: 48px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background:
+    rgba(37, 99, 235, 0.12);
+
+  font-size: 21px;
+}
+
+.file-details {
+  min-width: 0;
+
+  flex: 1;
+}
+
+.file-details strong,
+.file-details span {
+  display: block;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+.file-details strong {
+  font-size: 12px;
+}
+
+.file-details span {
+  margin-top: 5px;
+
+  color: rgba(255, 255, 255, 0.35);
+
+  font-size: 9px;
+}
+
+.remove-file {
+  width: 32px;
+  height: 32px;
+
+  border: 1px solid
+    rgba(248, 113, 113, 0.15);
+
+  border-radius: 8px;
+
+  background:
+    rgba(239, 68, 68, 0.05);
+
+  color: #f87171;
+
+  font-size: 20px;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.remove-file:hover {
+  background:
+    rgba(239, 68, 68, 0.12);
+}
+
+
+/* =========================================================
+   SUBMIT
+========================================================= */
+
+.upload-submit {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 240px;
+
+  height: 48px;
+
+  margin: 20px auto 0;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #4f8cff
+    );
+
+  color: white;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 12px 32px
+      rgba(37, 99, 235, 0.28);
+
+  transition: 0.25s ease;
+}
+
+.upload-submit:hover:not(:disabled) {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 17px 40px
+      rgba(37, 99, 235, 0.42);
+}
+
+.upload-submit:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+}
+
+
+/* Message */
+
+.upload-message {
+  width: fit-content;
+
+  max-width: 90%;
+
+  margin: 18px auto 0;
+
+  padding: 10px 14px;
+
+  border: 1px solid
+    rgba(96, 165, 250, 0.15);
+
+  border-radius: 8px;
+
+  background:
+    rgba(37, 99, 235, 0.06);
+
+  color: rgba(255, 255, 255, 0.65);
+
+  font-size: 10px;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   PROCESSING PIPELINE
+========================================================= */
+
+.processing-info {
+  margin-top: 45px;
+
+  padding: 23px;
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.07);
+
+  border-radius: 15px;
+
+  background:
+    rgba(8, 16, 29, 0.60);
+}
+
+.processing-title {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  color: rgba(255, 255, 255, 0.45);
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.3px;
+}
+
+.processing-title span {
+  color: #60a5fa;
+}
+
+.processing-steps {
+  margin-top: 22px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.processing-step {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 8px;
+
+  min-width: 75px;
+}
+
+.processing-step > div {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.10);
+
+  border-radius: 50%;
+
+  background:
+    rgba(255, 255, 255, 0.025);
+
+  color: rgba(255, 255, 255, 0.35);
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+.processing-step span {
+  color: rgba(255, 255, 255, 0.35);
+
+  font-size: 9px;
+}
+
+.processing-step.active-step > div {
+  border-color:
+    rgba(96, 165, 250, 0.40);
+
+  background:
+    rgba(37, 99, 235, 0.12);
+
+  color: #60a5fa;
+
+  box-shadow:
+    0 0 20px
+      rgba(37, 99, 235, 0.12);
+}
+
+.processing-step.active-step span {
+  color: #60a5fa;
+}
+
+.processing-line {
+  width: 70px;
+
+  height: 1px;
+
+  margin: 0 5px;
+
+  background:
+    rgba(255, 255, 255, 0.10);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .upload-header {
+    padding: 0 18px;
+  }
+
+  .upload-content {
+    width: 92%;
+
+    padding: 45px 0 60px;
+  }
+
+  .upload-heading h1 {
+    font-size: 32px;
+  }
+
+  .upload-dropzone {
+    min-height: 280px;
+
+    padding: 30px 20px;
+  }
+
+  .processing-steps {
+    justify-content: space-between;
+  }
+
+  .processing-line {
+    width: 25px;
+  }
+
+  .processing-step {
+    min-width: 55px;
+  }
+
+  .processing-step span {
+    font-size: 8px;
+  }
+}

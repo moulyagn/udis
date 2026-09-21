@@ -1,0 +1,318 @@
+.vault-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(80, 120, 255, 0.12),
+      transparent 35%
+    ),
+    #070b14;
+  color: #f5f7ff;
+  font-family: Arial, sans-serif;
+}
+
+.vault-header {
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 45px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(8, 12, 22, 0.92);
+}
+
+.vault-back-button {
+  border: none;
+  background: transparent;
+  color: #b9c7ff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.vault-back-button:hover {
+  color: white;
+}
+
+.vault-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.vault-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.vault-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vault-brand strong {
+  display: block;
+  font-size: 19px;
+  letter-spacing: 1px;
+}
+
+.vault-brand span {
+  display: block;
+  margin-top: 3px;
+  font-size: 9px;
+  color: #8994b5;
+  letter-spacing: 1.5px;
+}
+
+.vault-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 55px 30px 80px;
+}
+
+.vault-hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.vault-badge {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: rgba(100, 130, 255, 0.1);
+  border: 1px solid rgba(120, 145, 255, 0.25);
+  color: #aebeff;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.vault-hero h1 {
+  margin: 18px 0 12px;
+  font-size: 42px;
+}
+
+.vault-hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #929bb3;
+  line-height: 1.7;
+}
+
+.vault-upload-card,
+.vault-documents-card {
+  background: rgba(17, 23, 38, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 25px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.vault-card-title {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.vault-card-title span {
+  margin-right: 9px;
+  color: #9eb1ff;
+}
+
+.vault-upload-area {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1.5px dashed rgba(140, 155, 210, 0.35);
+  border-radius: 16px;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.vault-upload-area:hover {
+  border-color: #8299ff;
+  background: rgba(100, 120, 255, 0.05);
+}
+
+.vault-upload-area input {
+  display: none;
+}
+
+.vault-upload-icon {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.vault-upload-area h3 {
+  margin: 5px 0;
+  font-size: 17px;
+}
+
+.vault-upload-area p {
+  margin: 4px 0;
+  color: #7f89a3;
+  font-size: 13px;
+}
+
+.vault-upload-button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #617cff;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.vault-upload-button:hover {
+  opacity: 0.9;
+}
+
+.vault-upload-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.vault-message {
+  margin-top: 15px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background: rgba(100, 130, 255, 0.08);
+  color: #b9c7ff;
+  font-size: 14px;
+}
+
+.vault-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.vault-small-label {
+  color: #7886a8;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.vault-card-heading h2 {
+  margin: 8px 0 0;
+  font-size: 23px;
+}
+
+.vault-count {
+  padding: 8px 12px;
+  border-radius: 20px;
+  background: rgba(100, 130, 255, 0.1);
+  color: #aebeff;
+  font-size: 12px;
+}
+
+.vault-empty {
+  text-align: center;
+  padding: 55px 20px;
+  color: #8993aa;
+}
+
+.vault-empty-icon {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.vault-empty h3 {
+  color: #e6e9f3;
+  margin-bottom: 8px;
+}
+
+.vault-empty p {
+  font-size: 14px;
+}
+
+.vault-document-list {
+  margin-top: 25px;
+}
+
+.vault-document-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  margin-bottom: 10px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.vault-document-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(100, 130, 255, 0.1);
+  font-size: 20px;
+}
+
+.vault-document-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.vault-document-info strong {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vault-document-info span {
+  display: block;
+  margin-top: 5px;
+  color: #78839d;
+  font-size: 12px;
+}
+
+.vault-delete-button {
+  padding: 8px 13px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 90, 90, 0.25);
+  background: transparent;
+  color: #ff8585;
+  cursor: pointer;
+}
+
+.vault-delete-button:hover {
+  background: rgba(255, 80, 80, 0.08);
+}
+
+@media (max-width: 700px) {
+  .vault-header {
+    padding: 0 18px;
+  }
+
+  .vault-container {
+    padding: 35px 15px;
+  }
+
+  .vault-hero h1 {
+    font-size: 32px;
+  }
+
+  .vault-card-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .vault-document-item {
+    align-items: flex-start;
+  }
+}
